@@ -4,3 +4,4 @@ Introduction to C programming and the compilation process.
 - 2-assembler: Generates the assembly code of a C file.
 - 3-name: Compiles a C file and creates an executable named cisfun.
 - 4-puts.c: Prints a string using the puts function.
+- 5-printf.c: Prints a string using the printf function.
