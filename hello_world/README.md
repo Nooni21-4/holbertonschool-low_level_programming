@@ -5,3 +5,4 @@ Introduction to C programming and the compilation process.
 - 3-name: Compiles a C file and creates an executable named cisfun.
 - 4-puts.c: Prints a string using the puts function.
 - 5-printf.c: Prints a string using the printf function.
+- 6-size.c: Prints the size of various data types using sizeof.
