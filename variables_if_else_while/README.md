@@ -6,3 +6,4 @@ Introduction to variables, operators, conditional statements and while loops in 
 - 3-print_alphabets.c: Prints lowercase and uppercase alphabets using while loops-
 - 4-print_alphabt.c: Prints lowercase letters except e and q.
 - 5-print_numbers.c: Prints numbers from 0 to 9 using printf and a while loop.
+- 6-print_numberz.c: Prints numbers from 0 to 9 using putchar.
