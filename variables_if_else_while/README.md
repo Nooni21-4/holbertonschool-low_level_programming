@@ -9,3 +9,4 @@ Introduction to variables, operators, conditional statements and while loops in 
 - 6-print_numberz.c: Prints numbers from 0 to 9 using putchar.
 - 7-print_tebahpla.c: Prints the lowercase alphabet in reverse.
 - 8-print_base16.c: Prints all lowercase hexadecimal digits.
+- 9-print_comb.c: Prints single-digit numbers separated by commas and spaces.
